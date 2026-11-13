@@ -98,6 +98,13 @@ window.BDL_PROJECTS = [
         status: 'paper',
     },
     {
+        program: 'research', key: 'What does a force close cost?', name: 'What Does It Cost to Force-Close a Lightning Channel?',
+        url: 'research.html#ln-force-close-costs', shot: 'assets/research/ln-force-close-costs-cover.jpg',
+        question: 'Do fee spikes bring waves of Lightning force closes, and what does one cost?',
+        desc: 'Every Lightning channel close traced on-chain, 2018\u20132026: a force close costs 2\u20136 times a cooperative close, and fee spikes did not bring waves of them. arXiv:2611.16311.',
+        status: 'paper',
+    },
+    {
         program: 'research', key: 'Forensics', name: 'Coldcard RNG Investigation',
         url: 'https://bitcoindatalabs.github.io/coldcard-rng-tracker/', shot: 'screenshots/live/coldcard.jpg',
         question: '1,983 BTC swept in 22 hours. What happened on-chain?',

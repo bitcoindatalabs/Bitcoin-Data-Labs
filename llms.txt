@@ -10,6 +10,7 @@ How does the Lightning Network hold up when its software fails? Lightning is a p
 
 - [Does Client Diversity Protect the Lightning Network? Evidence from the 2026 Core Lightning Shutdown](https://arxiv.org/abs/2610.20952): Saurabh Kumar, Bitcoin Data Labs, arXiv:2610.20952 (v2). The damage from a software failure depends on whether it reaches the network's hubs, not on how many nodes run the failing software. Code and data: https://github.com/bitcoindatalabs/ln-client-diversity
 - [Who Patches the Lightning Network? Evidence from Release Lines in Gossip, 2023–2026](https://arxiv.org/abs/2610.30350): Saurabh Kumar, Bitcoin Data Labs, arXiv:2610.30350 (v1). Lightning nodes patch on release and platform schedules, not when a security advisory is published. Code and data: https://github.com/bitcoindatalabs/ln-upgrade-dynamics
+- [What Does It Cost to Force-Close a Lightning Channel? Evidence from 974,000 Channel Closes, 2018–2026](https://arxiv.org/abs/2611.16311): Saurabh Kumar, Bitcoin Data Labs, arXiv:2611.16311 (v1). Fee spikes do not bring waves of Lightning force closes, and a force close costs two to six times a cooperative close. Code and data: https://github.com/bitcoindatalabs/ln-force-close-costs
 
 ## Dashboards, reports and data
 

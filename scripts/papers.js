@@ -85,6 +85,40 @@ window.BDL_PAPERS = [
             { name: 'OSS App Stats', note: 'release cadence of Lightning implementations', url: 'https://bitcoindatalabs.github.io/oss-app-stats/' },
         ],
     },
+    {
+        id: 'ln-force-close-costs',
+        series: 'lightning-security',
+        num: '03',
+        question: 'What does a force close cost?',
+        title: 'What Does It Cost to Force-Close a Lightning Channel?',
+        subtitle: 'Evidence from 974,000 Channel Closes, 2018–2026',
+        authors: 'Saurabh Kumar',
+        arxiv: '2611.16311', version: 'v1', category: 'cs.CR', cross: 'cs.NI',
+        date: '2026-11-11', firstDate: '2026-11-11',
+        repo: 'https://github.com/bitcoindatalabs/ln-force-close-costs',
+        finding: 'Fee spikes do not bring waves of Lightning force closes, and a force close costs two to six times a cooperative close.',
+        summary: 'We trace every public channel close and every force close found on-chain from January 2018 to October 2026, '
+            + '973,581 closes, and follow each output to its spend. A force close costs 2\u20136 times a cooperative close in fees and '
+            + 'locks the closer\'s balance for days, which outweighs the fees only in low-fee years. When fees are high, HTLC '
+            + 'timeouts confirm late, yet since 2021 forwarding nodes lost only 38 payments. Anchor outputs became dust that '
+            + 'third parties sweep and miners collect, so zero-fee commitments should be judged by how promptly payments resolve '
+            + 'when fees spike.',
+        stats: [
+            { value: '973,581', label: 'Lightning channel closes traced on-chain, January 2018 to October 2026' },
+            { value: '0.97×', label: 'force closes in a fee-spike week and the next, against the four weeks before' },
+            { value: '38', label: 'payments lost by forwarding nodes to late HTLC timeouts since 2021' },
+        ],
+        figure: {
+            src: 'assets/research/ln-force-close-costs-fig.png', width: 1276, height: 588,
+            alt: 'Three panels: weekly median block fee rate on a log scale with fee-spike weeks marked, weekly public force closes per 1,000 open channels, and force closes around spikes relative to the four weeks before.',
+            caption: 'Fee spikes and force closes. Force closes in the spike week and the week after were no higher than in the four weeks before.',
+        },
+        cover: 'assets/research/ln-force-close-costs-cover.jpg',
+        related: [
+            { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-11-lightning-force-closes/' },
+            { name: 'Does Client Diversity Protect the Lightning Network?', note: 'paper 01, whose client labels this paper uses', url: '#ln-client-diversity' },
+        ],
+    },
 ];
 
 // arXiv-style BibTeX, built from the entry so the citation can't drift from the registry.
