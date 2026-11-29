@@ -30,12 +30,14 @@ PAGE = ROOT / 'research.html'
 LLMS = ROOT / 'llms.txt'
 SITE = 'https://bitcoindatalabs.org/'
 
-# Author identity for the JSON-LD. Add the ORCID iD and Google Scholar profile URLs to `sameAs` once they exist:
-# they are how search engines and AI tools tell this Saurabh Kumar from the many others.
 AUTHOR = {
     '@type': 'Person',
+    '@id': 'https://sorukumar.com/#saurabh-kumar',
     'name': 'Saurabh Kumar',
+    'alternateName': ['sorukumar'],
+    'url': 'https://sorukumar.com/',
     'affiliation': {'@type': 'Organization', 'name': 'Bitcoin Data Labs', 'url': SITE},
+    'sameAs': ['https://sorukumar.com/', 'https://bitcoindatalabs.org/', 'https://orangemetrics.xyz/', 'https://sorukumar.github.io/', 'https://www.linkedin.com/in/sorukumar/', 'https://github.com/sorukumar', 'https://github.com/bitcoindatalabs', 'https://x.com/sorukumar', 'https://orcid.org/0009-0004-7944-3492', 'https://scholar.google.com/citations?user=oaY9a0UAAAAJ&hl=en', 'https://zenodo.org/communities/bitcoindatalabs', 'https://dataverse.harvard.edu/dataverse/bitcoindatalabs', 'https://huggingface.co/BitcoindataLabs', 'https://sorukumar.medium.com/', 'https://maven.com/sorukumar/lightninganalytics'],
 }
 
 
@@ -121,6 +123,17 @@ def llms_txt(papers: list, series: dict, projects: list, about: str) -> str:
         f'- [Research]({SITE}research.html): the papers, with BibTeX for each',
         f'- [All work]({SITE}work.html): the full catalog of dashboards, reports, datasets and investigations',
         '- [GitHub](https://github.com/bitcoindatalabs): code and data for everything above',
+        '',
+        '## Leadership & Press',
+        '- **Saurabh Kumar — Founder**: Over 20 years leading data, experimentation, and risk systems (product optimization at PayPal, Head of Experimentation at Realtor.com, credit risk at HSBC), and founder of [OrangeMetrics](https://orangemetrics.xyz/).',
+        '  - Personal hub: https://sorukumar.com/',
+        '  - ORCID: https://orcid.org/0009-0004-7944-3492',
+        '  - Google Scholar: https://scholar.google.com/citations?user=oaY9a0UAAAAJ&hl=en',
+        '  - Zenodo community: https://zenodo.org/communities/bitcoindatalabs',
+        '  - Harvard Dataverse: https://dataverse.harvard.edu/dataverse/bitcoindatalabs',
+        '  - Hugging Face: https://huggingface.co/BitcoindataLabs',
+        '  - LinkedIn: https://www.linkedin.com/in/sorukumar/',
+        '  - Research press coverage: https://sorukumar.com/press.html',
         '',
     ]
     return '\n'.join(lines)

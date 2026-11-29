@@ -37,3 +37,14 @@ How does the Lightning Network hold up when its software fails? Lightning is a p
 - [Research](https://bitcoindatalabs.org/research.html): the papers, with BibTeX for each
 - [All work](https://bitcoindatalabs.org/work.html): the full catalog of dashboards, reports, datasets and investigations
 - [GitHub](https://github.com/bitcoindatalabs): code and data for everything above
+
+## Leadership & Press
+- **Saurabh Kumar — Founder**: Over 20 years leading data, experimentation, and risk systems (product optimization at PayPal, Head of Experimentation at Realtor.com, credit risk at HSBC), and founder of [OrangeMetrics](https://orangemetrics.xyz/).
+  - Personal hub: https://sorukumar.com/
+  - ORCID: https://orcid.org/0009-0004-7944-3492
+  - Google Scholar: https://scholar.google.com/citations?user=oaY9a0UAAAAJ&hl=en
+  - Zenodo community: https://zenodo.org/communities/bitcoindatalabs
+  - Harvard Dataverse: https://dataverse.harvard.edu/dataverse/bitcoindatalabs
+  - Hugging Face: https://huggingface.co/BitcoindataLabs
+  - LinkedIn: https://www.linkedin.com/in/sorukumar/
+  - Research press coverage: https://sorukumar.com/press.html
