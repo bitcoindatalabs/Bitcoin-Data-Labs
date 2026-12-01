@@ -4,6 +4,8 @@
  * Every number here must match the paper's abstract or its generated
  * numbers file; update both together when a new version goes up.
  *
+ * `num` is our internal tracking number: never display it on a page.
+ *
  * Add a paper: append an entry, render its cover (page 1, top) and one
  * key figure into assets/research/, and add a card to index.html #research.
  */
@@ -83,7 +85,7 @@ window.BDL_PAPERS = [
         },
         cover: 'assets/research/ln-upgrade-dynamics-cover.jpg',
         related: [
-            { name: 'Does Client Diversity Protect the Lightning Network?', note: 'paper 01, the client labels this paper builds on', url: '#ln-client-diversity' },
+            { name: 'Does Client Diversity Protect the Lightning Network?', note: 'the client labels this paper builds on', url: '#ln-client-diversity' },
             { name: 'OSS App Stats', note: 'release cadence of Lightning implementations', url: 'https://bitcoindatalabs.github.io/oss-app-stats/' },
         ],
     },
@@ -118,7 +120,7 @@ window.BDL_PAPERS = [
         cover: 'assets/research/ln-force-close-costs-cover.jpg',
         related: [
             { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-11-lightning-force-closes/' },
-            { name: 'Does Client Diversity Protect the Lightning Network?', note: 'paper 01, whose client labels this paper uses', url: '#ln-client-diversity' },
+            { name: 'Does Client Diversity Protect the Lightning Network?', note: 'the client labels this paper uses', url: '#ln-client-diversity' },
         ],
     },
     {
@@ -155,7 +157,7 @@ window.BDL_PAPERS = [
         cover: 'assets/research/mempool-policy-adoption-cover.jpg',
         related: [
             { name: 'Who Sets Bitcoin\'s Mempool Policy?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-11-who-sets-mempool-policy/' },
-            { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'paper 03, whose zero-fee exits depend on these rules', url: '#ln-force-close-costs' },
+            { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'zero-fee exits that depend on these rules', url: '#ln-force-close-costs' },
         ],
     },
 ];

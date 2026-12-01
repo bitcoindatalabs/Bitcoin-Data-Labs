@@ -330,7 +330,7 @@
                 <div class="card paper">
                     <div class="cover"><img src="../${esc(p.cover)}" alt="First page of ${esc(p.title)}"></div>
                     <div class="body">
-                        <span class="k">Paper ${esc(p.num)} · ${esc(p.question)} · arXiv:${esc(p.arxiv)}</span>
+                        <span class="k">${esc(p.question)} · arXiv:${esc(p.arxiv)}</span>
                         <p class="finding">${esc(p.finding)}</p>
                         <div class="stats">${p.stats.map(x => `<div><b>${esc(x.value)}</b><span>${esc(x.label)}</span></div>`).join('')}</div>
                     </div>

@@ -303,8 +303,8 @@
             <ol class="leads">
                 <li><div><b>Is Bitcoin Core development speeding up?</b><span>Monthly merges, review health and new contributors.</span></div></li>
                 <li><div><b>Who pays Bitcoin's developers, and for what?</b><span>Funders, grantees and the projects they support.</span></div></li>
-                <li><div><b>Does Lightning depend on one piece of software?</b><span>Paper 01: what the 2026 Core Lightning shutdown showed.</span></div></li>
-                <li><div><b>Do node operators patch after an advisory?</b><span>Paper 02: the release line of every public node, 2023–2026.</span></div></li>
+                <li><div><b>Does Lightning depend on one piece of software?</b><span>What the 2026 Core Lightning shutdown showed.</span></div></li>
+                <li><div><b>Do node operators patch after an advisory?</b><span>The release line of every public node, 2023–2026.</span></div></li>
                 <li><div><b>How concentrated is Bitcoin mining?</b><span>Every block since genesis attributed to its pool.</span></div></li>
                 <li><div><b>What happens when wallet randomness is weak?</b><span>1,983 BTC swept from 4,925 addresses in 22 hours.</span></div></li>
             </ol>
@@ -323,7 +323,7 @@
                 <p>Our aim is a public annual report for Bitcoin: the same measured, reproducible record for every major
                     implementation, every second layer and the chain itself, kept current and free to use.</p>
                 <ul>
-                    <li><b>Research.</b> Next in the series: what a force close costs, and how channels migrate if legacy signatures retire.</li>
+                    <li><b>Research.</b> More papers in the series on how Bitcoin's software reaches the people who run it, each with its code and data.</li>
                     <li><b>Coverage.</b> More implementations and Lightning clients, and more layers after Liquid.</li>
                     <li><b>Reach.</b> Every paper paired with a plain-language write-up for the people who run the software.</li>
                 </ul>
@@ -358,9 +358,10 @@
             const papers = window.BDL_PAPERS || [];
             const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
             document.querySelectorAll('.paper-count').forEach(el => { el.textContent = papers.length; });
-            document.getElementById('papers').innerHTML = papers.map(p => `
+            // Page 1 has room for one row of two: show the two newest papers; the count above covers all of them.
+            document.getElementById('papers').innerHTML = papers.slice(-2).map(p => `
                 <article class="paper">
-                    <div class="meta"><span>Paper ${esc(p.num)} · ${esc(p.question)}</span><a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv:${esc(p.arxiv)}</a></div>
+                    <div class="meta"><span>${esc(p.question)}</span><a href="https://arxiv.org/abs/${esc(p.arxiv)}">arXiv:${esc(p.arxiv)}</a></div>
                     <h3>${esc(p.title)}</h3>
                     <p class="finding">${esc(p.finding)}</p>
                     <ul>${p.stats.map(x => `<li><b class="num">${esc(x.value)}</b><span>${esc(x.label)}</span></li>`).join('')}</ul>
