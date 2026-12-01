@@ -105,6 +105,13 @@ window.BDL_PROJECTS = [
         status: 'paper',
     },
     {
+        program: 'research', key: 'Who sets mempool policy?', name: 'Who Sets Bitcoin\'s Mempool Policy?',
+        url: 'research.html#mempool-policy-adoption', shot: 'assets/research/mempool-policy-adoption-cover.jpg',
+        question: 'When Bitcoin Core changes its mempool policy, who decides when the change takes effect: Core, miners or nodes?',
+        desc: 'Seven mempool-policy changes of 2024\u20132026 dated for 22 pools and reachable nodes: miners moved first when a change paid and needed only a setting, and the Lightning safety rules took 8\u201320 months. arXiv:2611.39760.',
+        status: 'paper',
+    },
+    {
         program: 'research', key: 'Forensics', name: 'Coldcard RNG Investigation',
         url: 'https://bitcoindatalabs.github.io/coldcard-rng-tracker/', shot: 'screenshots/live/coldcard.jpg',
         question: '1,983 BTC swept in 22 hours. What happened on-chain?',

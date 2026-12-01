@@ -8,19 +8,21 @@
  * key figure into assets/research/, and add a card to index.html #research.
  */
 window.BDL_SERIES = {
-    'lightning-security': {
-        label: 'Lightning security',
-        question: 'How does the Lightning Network hold up when its software fails?',
-        blurb: 'Lightning is a payment network built on Bitcoin, run by thousands of independent operators on four '
-            + 'open-source implementations. In 2026 every implementation disclosed security vulnerabilities. This '
-            + 'series measures, from public gossip and the chain, how the network held up and how operators responded.',
+    'bitcoin-software': {
+        label: 'Open-source Bitcoin software',
+        question: 'How does Bitcoin\'s open-source software reach the people who run it?',
+        blurb: 'Bitcoin and its Lightning payment network run on open-source software that thousands of independent '
+            + 'node operators and mining pools choose to install, configure and upgrade. Between 2024 and 2026 Bitcoin '
+            + 'Core changed which transactions its nodes relay, and in 2026 every Lightning implementation disclosed '
+            + 'security vulnerabilities. This series measures, from public gossip, the chain and node snapshots, how '
+            + 'the network held up and who moved when the software changed.',
     },
 };
 
 window.BDL_PAPERS = [
     {
         id: 'ln-client-diversity',
-        series: 'lightning-security',
+        series: 'bitcoin-software',
         num: '01',
         question: 'Who fails?',
         title: 'Does Client Diversity Protect the Lightning Network?',
@@ -54,7 +56,7 @@ window.BDL_PAPERS = [
     },
     {
         id: 'ln-upgrade-dynamics',
-        series: 'lightning-security',
+        series: 'bitcoin-software',
         num: '02',
         question: 'Who patches?',
         title: 'Who Patches the Lightning Network?',
@@ -87,7 +89,7 @@ window.BDL_PAPERS = [
     },
     {
         id: 'ln-force-close-costs',
-        series: 'lightning-security',
+        series: 'bitcoin-software',
         num: '03',
         question: 'What does a force close cost?',
         title: 'What Does It Cost to Force-Close a Lightning Channel?',
@@ -117,6 +119,43 @@ window.BDL_PAPERS = [
         related: [
             { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-11-lightning-force-closes/' },
             { name: 'Does Client Diversity Protect the Lightning Network?', note: 'paper 01, whose client labels this paper uses', url: '#ln-client-diversity' },
+        ],
+    },
+    {
+        id: 'mempool-policy-adoption',
+        series: 'bitcoin-software',
+        num: '05',
+        question: 'Who sets mempool policy?',
+        title: 'Who Sets Bitcoin\'s Mempool Policy?',
+        subtitle: 'Evidence from Blocks and Node Snapshots, 2024\u20132026',
+        authors: 'Saurabh Kumar',
+        arxiv: '2611.39760', version: 'v1', category: 'cs.CR', cross: 'cs.NI',
+        date: '2026-11-29', firstDate: '2026-11-29',
+        repo: 'https://github.com/bitcoindatalabs/mempool-policy-adoption',
+        finding: 'Where a policy change paid and needed only a setting, miners moved first; the rules that protect Lightning '
+            + 'channel exits paid almost nothing and reached half the hashrate 8 to 20 months after release.',
+        summary: 'We date seven changes to Bitcoin Core\'s mempool policy of 2024\u20132026 for 22 mining pools across 124,395 '
+            + 'blocks, with an estimator fixed before we ran it, and set them beside daily snapshots of reachable nodes. The '
+            + 'answer depends on what a change offered pools. Half the hashrate mined sub-1 sat/vB transactions 43 days before '
+            + 'Core\'s release, when no node relayed them by default, and they earned adopters a share of fees 42 times that '
+            + 'of any other rule. The four rules that protect Lightning channel exits paid almost nothing and reached half the '
+            + 'hashrate 8 to 20 months after release; 7 of the 8 pools grouped with AntPool by template similarity never '
+            + 'adopted them. Large OP_RETURN outputs reached half the hashrate 7 months after Core allowed them, while 69% of '
+            + 'nodes still did not relay them.',
+        stats: [
+            { value: '124,395', label: 'blocks from 22 mining pools, June 2024 to November 2026' },
+            { value: '43', label: 'days before Core\'s release that half the hashrate mined sub-1 sat/vB transactions' },
+            { value: '7 of 8', label: 'pools grouped with AntPool by template similarity never adopted the Lightning safety rules' },
+        ],
+        figure: {
+            src: 'assets/research/mempool-policy-adoption-fig.png', width: 1540, height: 533,
+            alt: 'Seven policy rules in three groups (fee floor, Lightning safety, data carrier), each with three dates on a 2024 to 2026 axis: Core\'s first release, the day half the hashrate mined it, and the day half of reachable nodes relayed it, with the share of fee income each rule paid adopting pools on the right.',
+            caption: 'Three dates per rule: Core\'s first release, half the hashrate, half of reachable nodes. On the right, the share of fee income each rule paid adopting pools: 3.1% for the fee floor, at most 0.016% for the Lightning safety rules.',
+        },
+        cover: 'assets/research/mempool-policy-adoption-cover.jpg',
+        related: [
+            { name: 'Who Sets Bitcoin\'s Mempool Policy?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-11-who-sets-mempool-policy/' },
+            { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'paper 03, whose zero-fee exits depend on these rules', url: '#ln-force-close-costs' },
         ],
     },
 ];

@@ -8,9 +8,9 @@
         content="default-src 'self' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https:; connect-src 'self' https:;">
     <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
     <title>Research — Bitcoin Data Labs</title>
-    <meta name="description" content="Research papers from Bitcoin Data Labs on how the Lightning Network holds up when its software fails and how operators respond to security advisories, with the code and data behind every number.">
+    <meta name="description" content="Research papers from Bitcoin Data Labs on how Bitcoin's open-source software reaches the people who run it: how the Lightning Network holds up when its software fails, how operators respond to security advisories, and who sets Bitcoin's mempool policy, with the code and data behind every number.">
     <meta property="og:title" content="Research — Bitcoin Data Labs">
-    <meta property="og:description" content="Research papers on Lightning security, with the code and data behind every number. Preprints on arXiv.">
+    <meta property="og:description" content="Research papers on Bitcoin and Lightning software, with the code and data behind every number. Preprints on arXiv.">
     <meta property="og:image" content="https://bitcoindatalabs.org/screenshots/og-card.png">
     <meta property="og:url" content="https://bitcoindatalabs.org/research.html">
     <meta name="twitter:card" content="summary_large_image">
@@ -218,6 +218,70 @@
         "image": "https://bitcoindatalabs.org/assets/research/ln-force-close-costs-fig.png",
         "isAccessibleForFree": true
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://bitcoindatalabs.org/research.html#mempool-policy-adoption",
+        "headline": "Who Sets Bitcoin's Mempool Policy?",
+        "alternativeHeadline": "Evidence from Blocks and Node Snapshots, 2024–2026",
+        "name": "Who Sets Bitcoin's Mempool Policy? Evidence from Blocks and Node Snapshots, 2024–2026",
+        "author": {
+          "@type": "Person",
+          "@id": "https://sorukumar.com/#saurabh-kumar",
+          "name": "Saurabh Kumar",
+          "alternateName": [
+            "sorukumar"
+          ],
+          "url": "https://sorukumar.com/",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Bitcoin Data Labs",
+            "url": "https://bitcoindatalabs.org/"
+          },
+          "sameAs": [
+            "https://sorukumar.com/",
+            "https://bitcoindatalabs.org/",
+            "https://orangemetrics.xyz/",
+            "https://sorukumar.github.io/",
+            "https://www.linkedin.com/in/sorukumar/",
+            "https://github.com/sorukumar",
+            "https://github.com/bitcoindatalabs",
+            "https://x.com/sorukumar",
+            "https://orcid.org/0009-0004-7944-3492",
+            "https://scholar.google.com/citations?user=oaY9a0UAAAAJ&hl=en",
+            "https://zenodo.org/communities/bitcoindatalabs",
+            "https://dataverse.harvard.edu/dataverse/bitcoindatalabs",
+            "https://huggingface.co/BitcoindataLabs",
+            "https://sorukumar.medium.com/",
+            "https://maven.com/sorukumar/lightninganalytics"
+          ]
+        },
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "description": "Where a policy change paid and needed only a setting, miners moved first; the rules that protect Lightning channel exits paid almost nothing and reached half the hashrate 8 to 20 months after release.",
+        "abstract": "We date seven changes to Bitcoin Core's mempool policy of 2024–2026 for 22 mining pools across 124,395 blocks, with an estimator fixed before we ran it, and set them beside daily snapshots of reachable nodes. The answer depends on what a change offered pools. Half the hashrate mined sub-1 sat/vB transactions 43 days before Core's release, when no node relayed them by default, and they earned adopters a share of fees 42 times that of any other rule. The four rules that protect Lightning channel exits paid almost nothing and reached half the hashrate 8 to 20 months after release; 7 of the 8 pools grouped with AntPool by template similarity never adopted them. Large OP_RETURN outputs reached half the hashrate 7 months after Core allowed them, while 69% of nodes still did not relay them.",
+        "url": "https://arxiv.org/abs/2611.39760",
+        "sameAs": [
+          "https://doi.org/10.48550/arXiv.2611.39760"
+        ],
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "propertyID": "arXiv",
+            "value": "2611.39760"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.48550/arXiv.2611.39760"
+          }
+        ],
+        "image": "https://bitcoindatalabs.org/assets/research/mempool-policy-adoption-fig.png",
+        "isAccessibleForFree": true
+      }
     }
   ]
 }
@@ -243,9 +307,9 @@
             <div class="wrap">
                 <!-- The paper list is rendered from scripts/papers.js; the copy between the prerender markers is for
                      crawlers that don't run JavaScript. Refresh it with: python tools/prerender_research.py -->
-                <div class="band-head" id="series-head"><!-- prerender:series-head --><p class="eyebrow">Series · Lightning security</p>
-                    <h2>How does the Lightning Network hold up when its software fails?</h2>
-                    <p>Lightning is a payment network built on Bitcoin, run by thousands of independent operators on four open-source implementations. In 2026 every implementation disclosed security vulnerabilities. This series measures, from public gossip and the chain, how the network held up and how operators responded.</p><!-- /prerender:series-head --></div>
+                <div class="band-head" id="series-head"><!-- prerender:series-head --><p class="eyebrow">Series · Open-source Bitcoin software</p>
+                    <h2>How does Bitcoin's open-source software reach the people who run it?</h2>
+                    <p>Bitcoin and its Lightning payment network run on open-source software that thousands of independent node operators and mining pools choose to install, configure and upgrade. Between 2024 and 2026 Bitcoin Core changed which transactions its nodes relay, and in 2026 every Lightning implementation disclosed security vulnerabilities. This series measures, from public gossip, the chain and node snapshots, how the network held up and who moved when the software changed.</p><!-- /prerender:series-head --></div>
                 <div class="papers" id="papers"><!-- prerender:papers --><article class="paper" id="ln-client-diversity">
                     <div class="paper-main">
                         <div class="paper-meta">
@@ -355,6 +419,43 @@
                     <figure class="paper-fig">
                         <a href="https://arxiv.org/abs/2611.16311" target="_blank" rel="noopener noreferrer"><img src="assets/research/ln-force-close-costs-fig.png" alt="Three panels: weekly median block fee rate on a log scale with fee-spike weeks marked, weekly public force closes per 1,000 open channels, and force closes around spikes relative to the four weeks before." loading="lazy" width="1276" height="588"></a>
                         <figcaption>Fee spikes and force closes. Force closes in the spike week and the week after were no higher than in the four weeks before.</figcaption>
+                    </figure>
+                </article>
+                <article class="paper" id="mempool-policy-adoption">
+                    <div class="paper-main">
+                        <div class="paper-meta">
+                            <span class="lens-key">Paper 05 · Who sets mempool policy?</span>
+                            <a class="tag tag-accent" href="https://arxiv.org/abs/2611.39760" target="_blank" rel="noopener noreferrer">arXiv:2611.39760 · v1</a>
+                        </div>
+                        <h3>Who Sets Bitcoin's Mempool Policy?<span>Evidence from Blocks and Node Snapshots, 2024–2026</span></h3>
+                        <p class="paper-byline">Saurabh Kumar · Bitcoin Data Labs · November 2026 · cs.CR, cs.NI</p>
+                        <p class="paper-finding">Where a policy change paid and needed only a setting, miners moved first; the rules that protect Lightning channel exits paid almost nothing and reached half the hashrate 8 to 20 months after release.</p>
+                        <p class="paper-summary">We date seven changes to Bitcoin Core's mempool policy of 2024–2026 for 22 mining pools across 124,395 blocks, with an estimator fixed before we ran it, and set them beside daily snapshots of reachable nodes. The answer depends on what a change offered pools. Half the hashrate mined sub-1 sat/vB transactions 43 days before Core's release, when no node relayed them by default, and they earned adopters a share of fees 42 times that of any other rule. The four rules that protect Lightning channel exits paid almost nothing and reached half the hashrate 8 to 20 months after release; 7 of the 8 pools grouped with AntPool by template similarity never adopted them. Large OP_RETURN outputs reached half the hashrate 7 months after Core allowed them, while 69% of nodes still did not relay them.</p>
+                        <div class="paper-stats"><div><b class="num">124,395</b><span>blocks from 22 mining pools, June 2024 to November 2026</span></div><div><b class="num">43</b><span>days before Core's release that half the hashrate mined sub-1 sat/vB transactions</span></div><div><b class="num">7 of 8</b><span>pools grouped with AntPool by template similarity never adopted the Lightning safety rules</span></div></div>
+                        <div class="paper-actions">
+                            <a class="btn btn-primary" href="https://arxiv.org/abs/2611.39760" target="_blank" rel="noopener noreferrer">Read on arXiv <i class="fas fa-arrow-up-right-from-square"></i></a>
+                            <a class="btn btn-quiet" href="https://arxiv.org/pdf/2611.39760" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a class="btn btn-quiet" href="https://github.com/bitcoindatalabs/mempool-policy-adoption" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code &amp; data</a>
+                            <button class="btn btn-quiet" type="button" data-cite="mempool-policy-adoption" aria-expanded="false"><i class="fas fa-quote-right"></i> Cite</button>
+                        </div>
+                        <div class="paper-cite" id="cite-mempool-policy-adoption" hidden="">
+                            <pre>@misc{kumar2026mempoolpolicyadoption,
+  title         = {Who Sets Bitcoin's Mempool Policy? Evidence from Blocks and Node Snapshots, 2024--2026},
+  author        = {Saurabh Kumar},
+  year          = {2026},
+  eprint        = {2611.39760},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  doi           = {10.48550/arXiv.2611.39760},
+  url           = {https://arxiv.org/abs/2611.39760}
+}</pre>
+                            <button class="btn btn-quiet" type="button" data-copy="mempool-policy-adoption"><i class="far fa-copy"></i> Copy BibTeX</button>
+                        </div>
+                        <div class="paper-related"><b>Related</b><a href="https://bitcoindatalabs.github.io/deep-dives/analyses/2026-11-who-sets-mempool-policy/" target="_blank" rel="noopener noreferrer">Who Sets Bitcoin's Mempool Policy?</a><span>plain-language deep dive</span><a href="#ln-force-close-costs">What Does It Cost to Force-Close a Lightning Channel?</a><span>paper 03, whose zero-fee exits depend on these rules</span></div>
+                    </div>
+                    <figure class="paper-fig">
+                        <a href="https://arxiv.org/abs/2611.39760" target="_blank" rel="noopener noreferrer"><img src="assets/research/mempool-policy-adoption-fig.png" alt="Seven policy rules in three groups (fee floor, Lightning safety, data carrier), each with three dates on a 2024 to 2026 axis: Core's first release, the day half the hashrate mined it, and the day half of reachable nodes relayed it, with the share of fee income each rule paid adopting pools on the right." loading="lazy" width="1540" height="533"></a>
+                        <figcaption>Three dates per rule: Core's first release, half the hashrate, half of reachable nodes. On the right, the share of fee income each rule paid adopting pools: 3.1% for the fee floor, at most 0.016% for the Lightning safety rules.</figcaption>
                     </figure>
                 </article><!-- /prerender:papers --></div>
             </div>
