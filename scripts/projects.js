@@ -113,7 +113,7 @@ window.BDL_PROJECTS = [
     },
     {
         program: 'research', key: 'Forensics', name: 'Coldcard RNG Investigation',
-        url: 'https://bitcoindatalabs.github.io/coldcard-rng-tracker/', shot: 'screenshots/live/coldcard.jpg',
+        url: 'https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/', shot: 'screenshots/live/coldcard.jpg',
         question: '1,983 BTC swept in 22 hours. What happened on-chain?',
         desc: 'A wave-by-wave reconstruction of a weak-RNG sweep: 4,925 drained addresses, attacker evolution, fund-flow graph, and full methodology.',
         status: 'published',
