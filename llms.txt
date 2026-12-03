@@ -24,7 +24,7 @@ How does Bitcoin's open-source software reach the people who run it? Bitcoin and
 - [Lightning Dashboard](https://lightning.bitcoindatalabs.org/): Which nodes matter, and where is liquidity moving?
 - [LN Graph Viz](https://bitcoindatalabs.github.io/ln-graph-viz/): What does the Lightning Network actually look like?
 - [L2 Watch](https://bitcoindatalabs.github.io/l2-watch/): How much Bitcoin lives on sidechains, and how are they run?
-- [Coldcard RNG Investigation](https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/): 1,983 BTC swept in 22 hours. What happened on-chain?
+- [Coldcard RNG Investigation](https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/): 1,383.75 BTC drained on July 30–31, 2026, 78% of it in 41 minutes. What happened on-chain?
 - [Mining Pool Profiler](https://bitcoindatalabs.github.io/bitcoin-mining-pools/): How centralized is Bitcoin mining, and how has that changed?
 - [Deep Dives](https://bitcoindatalabs.github.io/deep-dives/): When something breaks or shifts, what does the data say?
 - [OSS App Stats](https://bitcoindatalabs.github.io/oss-app-stats/): Which Bitcoin open-source apps are people actually using?
