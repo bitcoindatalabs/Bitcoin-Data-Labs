@@ -112,6 +112,13 @@ window.BDL_PROJECTS = [
         status: 'paper',
     },
     {
+        program: 'research', key: 'When do holders rotate keys?', name: 'When Do Bitcoin Holders Rotate Their Keys?',
+        url: 'research.html#cold-storage-key-rotation', shot: 'assets/research/cold-storage-key-rotation-cover.jpg',
+        question: 'When a wallet key-generation flaw is disclosed, how fast do Bitcoin holders actually move exposed coins?',
+        desc: 'Wallet vulnerability disclosures from 2013 to 2026 measured on chain: holders moved fast under active theft (3.177\u00d7 in 2013, 4.349\u00d7 in 2026), multisig vaults took days longer with zero drained, and 2023 non-theft flaws stayed below detection floors. arXiv:2612.21075.',
+        status: 'paper',
+    },
+    {
         program: 'research', key: 'Forensics', name: 'Coldcard RNG Investigation',
         url: 'https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/', shot: 'screenshots/live/coldcard.jpg',
         question: '1,383.75 BTC drained, 78% of it in 41 minutes. What happened on-chain?',

@@ -160,11 +160,41 @@ window.BDL_PAPERS = [
             { name: 'What Does It Cost to Force-Close a Lightning Channel?', note: 'zero-fee exits that depend on these rules', url: '#ln-force-close-costs' },
         ],
     },
+    {
+        id: 'cold-storage-key-rotation',
+        series: 'bitcoin-software',
+        num: '07',
+        question: 'When do holders rotate keys?',
+        title: 'When Do Bitcoin Holders Rotate Their Keys?',
+        subtitle: 'Evidence from Wallet Vulnerability Disclosures, 2013\u20132026',
+        authors: 'Saurabh Kumar and Marisha Sahay',
+        arxiv: '2612.21075', version: 'v1', category: 'cs.CR', cross: '',
+        date: '2026-12-14', firstDate: '2026-12-14',
+        repo: 'https://github.com/bitcoindatalabs/cold-storage-key-rotation',
+        finding: 'Holders moved quickly under active theft, not detectably otherwise; single-key rotation took days and multisig longer while attackers swept day 0.',
+        summary: 'When a wallet key-generation flaw is disclosed, patching software does not protect existing weak keys: holders must move coins on chain, and multisignature vaults require several signers. Using every Bitcoin transaction through block 978,255 (30 November 2026), we compare dormant spends matching each exposed script type and creation window against matched unexposed controls, checked with placebo dates. After the 2013 Android random-number alert, single-output sweeps of vulnerable-era keys rose 3.177-fold in Week 1. After the 2026 Coldcard drain, spends of vulnerable-era single-key outputs rose 4.349-fold, with a 30-day excess of 114,003.48 BTC, half moved by day 3 while attackers took 75.9% of what they swept on day 0. Counting transactions, 2-of-3 and 3-of-5 native-SegWit (P2WSH) vaults reached half their excess by days 5 and 6; no multisignature output was drained. Randstorm and the other 2023 disclosures without active theft moved no dormant outputs above our detection floors.',
+        stats: [
+            { value: '4.349\u00d7', label: 'Week-1 rise in vulnerable-era single-key spends after the 2026 Coldcard drain' },
+            { value: '114,003.48', label: 'BTC 30-day excess in vulnerable-era P2WPKH (half moved by day 3; 0 multisig drained)' },
+            { value: '5\u20136 days', label: 'median lag for 2-of-3 and 3-of-5 P2WSH vaults (vs day 0 for 75.9% of attacker sweeps)' },
+        ],
+        figure: {
+            src: 'assets/research/cold-storage-key-rotation-fig.png', width: 1540, height: 508,
+            alt: 'Four-panel daily event-time comparison of exposed versus matched control dormant spends around Android 2013, Milk Sad and Randstorm 2023, and Coldcard 2026: sharp Week-1 spikes under active theft in 2013 and 2026, flat paths in 2023.',
+            caption: 'Daily dormant spends divided by baseline mean around four disclosures (log scale, Week 1 shaded): immediate spikes under active theft in 2013 and 2026, and no detectable rise after 2023 non-theft disclosures.',
+        },
+        cover: 'assets/research/cold-storage-key-rotation-cover.jpg',
+        related: [
+            { name: 'When Do Bitcoin Holders Rotate Their Keys?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-when-holders-rotate-keys/' },
+            { name: 'Coldcard RNG Investigation', note: 'live incident forensics dataset', url: 'https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/' },
+            { name: 'Who Patches the Lightning Network?', note: 'software patching vs key rotation', url: '#ln-upgrade-dynamics' },
+        ],
+    },
 ];
 
 // arXiv-style BibTeX, built from the entry so the citation can't drift from the registry.
 window.BDL_BIBTEX = function (p) {
-    const key = 'kumar' + p.date.slice(0, 4) + p.id.replace(/^ln-/, '').replace(/-/g, '');
+    const key = p.id === 'cold-storage-key-rotation' ? 'kumar2026coldstorage' : 'kumar' + p.date.slice(0, 4) + p.id.replace(/^ln-/, '').replace(/-/g, '');
     return [
         `@misc{${key},`,
         `  title         = {${p.title} ${p.subtitle.replace('–', '--')}},`,

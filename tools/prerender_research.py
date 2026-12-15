@@ -41,6 +41,15 @@ AUTHOR = {
 }
 
 
+COAUTHORS = {
+    'Marisha Sahay': {
+        '@type': 'Person',
+        'name': 'Marisha Sahay',
+        'affiliation': {'@type': 'Organization', 'name': 'Bitcoin Data Labs', 'url': SITE},
+        'sameAs': ['https://orcid.org/0009-0008-7435-1627'],
+    },
+}
+
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -67,7 +76,7 @@ def json_ld(papers: list) -> str:
                 'headline': p['title'],
                 'alternativeHeadline': p['subtitle'],
                 'name': f'{p["title"]} {p["subtitle"]}',
-                'author': AUTHOR,
+                'author': ([AUTHOR] + [v for k, v in COAUTHORS.items() if k in p['authors']]) if any(k in p['authors'] for k in COAUTHORS) else AUTHOR,
                 'datePublished': p['firstDate'],
                 'dateModified': p['date'],
                 'description': p['finding'],

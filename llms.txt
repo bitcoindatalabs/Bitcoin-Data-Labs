@@ -12,6 +12,7 @@ How does Bitcoin's open-source software reach the people who run it? Bitcoin and
 - [Who Patches the Lightning Network? Evidence from Release Lines in Gossip, 2023–2026](https://arxiv.org/abs/2610.30350): Saurabh Kumar, Bitcoin Data Labs, arXiv:2610.30350 (v1). Lightning nodes patch on release and platform schedules, not when a security advisory is published. Code and data: https://github.com/bitcoindatalabs/ln-upgrade-dynamics
 - [What Does It Cost to Force-Close a Lightning Channel? Evidence from 974,000 Channel Closes, 2018–2026](https://arxiv.org/abs/2611.16311): Saurabh Kumar, Bitcoin Data Labs, arXiv:2611.16311 (v1). Fee spikes do not bring waves of Lightning force closes, and a force close costs two to six times a cooperative close. Code and data: https://github.com/bitcoindatalabs/ln-force-close-costs
 - [Who Sets Bitcoin's Mempool Policy? Evidence from Blocks and Node Snapshots, 2024–2026](https://arxiv.org/abs/2611.39760): Saurabh Kumar, Bitcoin Data Labs, arXiv:2611.39760 (v1). Where a policy change paid and needed only a setting, miners moved first; the rules that protect Lightning channel exits paid almost nothing and reached half the hashrate 8 to 20 months after release. Code and data: https://github.com/bitcoindatalabs/mempool-policy-adoption
+- [When Do Bitcoin Holders Rotate Their Keys? Evidence from Wallet Vulnerability Disclosures, 2013–2026](https://arxiv.org/abs/2612.21075): Saurabh Kumar and Marisha Sahay, Bitcoin Data Labs, arXiv:2612.21075 (v1). Holders moved quickly under active theft, not detectably otherwise; single-key rotation took days and multisig longer while attackers swept day 0. Code and data: https://github.com/bitcoindatalabs/cold-storage-key-rotation
 
 ## Dashboards, reports and data
 
@@ -24,7 +25,7 @@ How does Bitcoin's open-source software reach the people who run it? Bitcoin and
 - [Lightning Dashboard](https://lightning.bitcoindatalabs.org/): Which nodes matter, and where is liquidity moving?
 - [LN Graph Viz](https://bitcoindatalabs.github.io/ln-graph-viz/): What does the Lightning Network actually look like?
 - [L2 Watch](https://bitcoindatalabs.github.io/l2-watch/): How much Bitcoin lives on sidechains, and how are they run?
-- [Coldcard RNG Investigation](https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/): 1,383.75 BTC drained on July 30–31, 2026, 78% of it in 41 minutes. What happened on-chain?
+- [Coldcard RNG Investigation](https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/): 1,383.75 BTC drained, 78% of it in 41 minutes. What happened on-chain?
 - [Mining Pool Profiler](https://bitcoindatalabs.github.io/bitcoin-mining-pools/): How centralized is Bitcoin mining, and how has that changed?
 - [Deep Dives](https://bitcoindatalabs.github.io/deep-dives/): When something breaks or shifts, what does the data say?
 - [OSS App Stats](https://bitcoindatalabs.github.io/oss-app-stats/): Which Bitcoin open-source apps are people actually using?
