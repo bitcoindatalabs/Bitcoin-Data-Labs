@@ -360,6 +360,84 @@
         "image": "https://bitcoindatalabs.org/assets/research/cold-storage-key-rotation-fig.png",
         "isAccessibleForFree": true
       }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://bitcoindatalabs.org/research.html#pq-exposure-migration",
+        "headline": "Do Bitcoin Holders Move Quantum-Exposed Coins?",
+        "alternativeHeadline": "Evidence from Key-Level Exposure and Flows, 2009–2026",
+        "name": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009–2026",
+        "author": [
+          {
+            "@type": "Person",
+            "@id": "https://sorukumar.com/#saurabh-kumar",
+            "name": "Saurabh Kumar",
+            "alternateName": [
+              "sorukumar"
+            ],
+            "url": "https://sorukumar.com/",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "Bitcoin Data Labs",
+              "url": "https://bitcoindatalabs.org/"
+            },
+            "sameAs": [
+              "https://sorukumar.com/",
+              "https://bitcoindatalabs.org/",
+              "https://orangemetrics.xyz/",
+              "https://sorukumar.github.io/",
+              "https://www.linkedin.com/in/sorukumar/",
+              "https://github.com/sorukumar",
+              "https://github.com/bitcoindatalabs",
+              "https://x.com/sorukumar",
+              "https://orcid.org/0009-0004-7944-3492",
+              "https://scholar.google.com/citations?user=oaY9a0UAAAAJ&hl=en",
+              "https://zenodo.org/communities/bitcoindatalabs",
+              "https://dataverse.harvard.edu/dataverse/bitcoindatalabs",
+              "https://huggingface.co/BitcoindataLabs",
+              "https://sorukumar.medium.com/",
+              "https://maven.com/sorukumar/lightninganalytics"
+            ]
+          },
+          {
+            "@type": "Person",
+            "name": "Marisha Sahay",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "Bitcoin Data Labs",
+              "url": "https://bitcoindatalabs.org/"
+            },
+            "sameAs": [
+              "https://orcid.org/0009-0008-7435-1627"
+            ]
+          }
+        ],
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "description": "Stopping address reuse shrinks most exposed BTC without a soft fork; dormant coins stay a third of supply.",
+        "abstract": "A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Assigning every output an exposure height under draft BIP 362 by key rather than address, we track the exposed stock and flows month by month from 2009 to November 2026 (within 0.009% of an independent key-level count). Through 30 November 2026, 7.24 million BTC (35.96% of supply) sat exposed at rest, up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction. In a descriptive post-cut check through 13 December 2026 after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%), driven 92.2% by outputs of at least 100 BTC and 92.2% by reused hash-based formats, while 98.8% of P2PK stayed unspent.",
+        "url": "https://arxiv.org/abs/2612.26891",
+        "sameAs": [
+          "https://doi.org/10.48550/arXiv.2612.26891"
+        ],
+        "identifier": [
+          {
+            "@type": "PropertyValue",
+            "propertyID": "arXiv",
+            "value": "2612.26891"
+          },
+          {
+            "@type": "PropertyValue",
+            "propertyID": "DOI",
+            "value": "10.48550/arXiv.2612.26891"
+          }
+        ],
+        "image": "https://bitcoindatalabs.org/assets/research/pq-exposure-migration-fig.png",
+        "isAccessibleForFree": true
+      }
     }
   ]
 }
@@ -566,11 +644,48 @@
 }</pre>
                             <button class="btn btn-quiet" type="button" data-copy="cold-storage-key-rotation"><i class="far fa-copy"></i> Copy BibTeX</button>
                         </div>
-                        <div class="paper-related"><b>Related</b><a href="https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-when-holders-rotate-keys/" target="_blank" rel="noopener noreferrer">When Do Bitcoin Holders Rotate Their Keys?</a><span>plain-language deep dive</span><a href="https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/" target="_blank" rel="noopener noreferrer">Coldcard RNG Investigation</a><span>live incident forensics dataset</span><a href="#ln-upgrade-dynamics">Who Patches the Lightning Network?</a><span>software patching vs key rotation</span></div>
+                        <div class="paper-related"><b>Related</b><a href="https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-when-holders-rotate-keys/" target="_blank" rel="noopener noreferrer">When Do Bitcoin Holders Rotate Their Keys?</a><span>plain-language deep dive</span><a href="https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/" target="_blank" rel="noopener noreferrer">Coldcard RNG Investigation</a><span>live incident forensics dataset</span><a href="#ln-upgrade-dynamics">Who Patches the Lightning Network?</a><span>software patching vs key rotation</span><a href="#pq-exposure-migration">Do Bitcoin Holders Move Quantum-Exposed Coins?</a><span>companion study on quantum-exposed supply</span></div>
                     </div>
                     <figure class="paper-fig">
                         <a href="https://arxiv.org/abs/2612.21075" target="_blank" rel="noopener noreferrer"><img src="assets/research/cold-storage-key-rotation-fig.png" alt="Four-panel daily event-time comparison of exposed versus matched control dormant spends around Android 2013, Milk Sad and Randstorm 2023, and Coldcard 2026: sharp Week-1 spikes under active theft in 2013 and 2026, flat paths in 2023." loading="lazy" width="1540" height="508"></a>
                         <figcaption>Daily dormant spends divided by baseline mean around four disclosures (log scale, Week 1 shaded): immediate spikes under active theft in 2013 and 2026, and no detectable rise after 2023 non-theft disclosures.</figcaption>
+                    </figure>
+                </article>
+                <article class="paper" id="pq-exposure-migration">
+                    <div class="paper-main">
+                        <div class="paper-meta">
+                            <span class="lens-key">Do holders move exposed coins?</span>
+                            <a class="tag tag-accent" href="https://arxiv.org/abs/2612.26891" target="_blank" rel="noopener noreferrer">arXiv:2612.26891 · v1</a>
+                        </div>
+                        <h3>Do Bitcoin Holders Move Quantum-Exposed Coins?<span>Evidence from Key-Level Exposure and Flows, 2009–2026</span></h3>
+                        <p class="paper-byline">Saurabh Kumar and Marisha Sahay · Bitcoin Data Labs · December 2026 · cs.CR</p>
+                        <p class="paper-finding">Stopping address reuse shrinks most exposed BTC without a soft fork; dormant coins stay a third of supply.</p>
+                        <p class="paper-summary">A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Assigning every output an exposure height under draft BIP 362 by key rather than address, we track the exposed stock and flows month by month from 2009 to November 2026 (within 0.009% of an independent key-level count). Through 30 November 2026, 7.24 million BTC (35.96% of supply) sat exposed at rest, up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction. In a descriptive post-cut check through 13 December 2026 after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%), driven 92.2% by outputs of at least 100 BTC and 92.2% by reused hash-based formats, while 98.8% of P2PK stayed unspent.</p>
+                        <div class="paper-stats"><div><b class="num">7.24M BTC</b><span>exposed on 30 Nov 2026 (35.96% of supply; 73.3% reused)</span></div><div><b class="num">0 of 12</b><span>2024–2026 milestones moved coins to fresh keys</span></div><div><b class="num">−878,277</b><span>BTC drop, 1–13 Dec (92.2% reused ≥100 BTC; 98.8% P2PK unspent)</span></div></div>
+                        <div class="paper-actions">
+                            <a class="btn btn-primary" href="https://arxiv.org/abs/2612.26891" target="_blank" rel="noopener noreferrer">Read on arXiv <i class="fas fa-arrow-up-right-from-square"></i></a>
+                            <a class="btn btn-quiet" href="https://arxiv.org/pdf/2612.26891" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a class="btn btn-quiet" href="https://github.com/bitcoindatalabs/pq-exposure-migration" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code &amp; data</a>
+                            <button class="btn btn-quiet" type="button" data-cite="pq-exposure-migration" aria-expanded="false"><i class="fas fa-quote-right"></i> Cite</button>
+                        </div>
+                        <div class="paper-cite" id="cite-pq-exposure-migration" hidden="">
+                            <pre>@misc{kumar2026pqexposure,
+  title         = {Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009--2026},
+  author        = {Saurabh Kumar and Marisha Sahay},
+  year          = {2026},
+  eprint        = {2612.26891},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  doi           = {10.48550/arXiv.2612.26891},
+  url           = {https://arxiv.org/abs/2612.26891}
+}</pre>
+                            <button class="btn btn-quiet" type="button" data-copy="pq-exposure-migration"><i class="far fa-copy"></i> Copy BibTeX</button>
+                        </div>
+                        <div class="paper-related"><b>Related</b><a href="https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-do-holders-move-quantum-coins/" target="_blank" rel="noopener noreferrer">Do Bitcoin Holders Move Quantum-Exposed Coins?</a><span>plain-language deep dive</span><a href="#cold-storage-key-rotation">When Do Bitcoin Holders Rotate Their Keys?</a><span>companion study on wallet vulnerability rotation</span></div>
+                    </div>
+                    <figure class="paper-fig">
+                        <a href="https://arxiv.org/abs/2612.26891" target="_blank" rel="noopener noreferrer"><img src="assets/research/pq-exposure-migration-fig.png" alt="Monthly Bitcoin supply exposed at rest from 2009 to November 2026 stacked by script type, rising from 29.0% in January 2021 to 35.96% (7.24 million BTC) in November 2026, with reused SegWit outputs forming the largest share." loading="lazy" width="1540" height="506"></a>
+                        <figcaption>Monthly Bitcoin supply exposed at rest under BIP 362 by script type, 2009–November 2026. Reused hash-based formats (P2WPKH, P2PKH, P2SH, P2WSH) account for 73.3% of exposed BTC.</figcaption>
                     </figure>
                 </article><!-- /prerender:papers --></div>
             </div>

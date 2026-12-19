@@ -119,6 +119,13 @@ window.BDL_PROJECTS = [
         status: 'paper',
     },
     {
+        program: 'research', key: 'Do holders move quantum-exposed coins?', name: 'Do Bitcoin Holders Move Quantum-Exposed Coins?',
+        url: 'research.html#pq-exposure-migration', shot: 'assets/research/pq-exposure-migration-cover.jpg',
+        question: 'How much Bitcoin supply is quantum-exposed at rest, why did it grow, and did holders move?',
+        desc: 'Key-level BIP 362 exposed-supply stock and flows from 2009 to December 2026: 7.24M BTC (35.96%) exposed by 30 Nov via address reuse, 0/12 milestones moved dormant coins, then an 878,277 BTC drop on 1\u201313 Dec driven 92.2% by reused \u2265100 BTC outputs while 98.8% of P2PK stayed unspent. arXiv:2612.26891.',
+        status: 'paper',
+    },
+    {
         program: 'research', key: 'Forensics', name: 'Coldcard RNG Investigation',
         url: 'https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/', shot: 'screenshots/live/coldcard.jpg',
         question: '1,383.75 BTC drained, 78% of it in 41 minutes. What happened on-chain?',

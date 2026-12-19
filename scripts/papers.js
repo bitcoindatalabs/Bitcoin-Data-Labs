@@ -188,13 +188,44 @@ window.BDL_PAPERS = [
             { name: 'When Do Bitcoin Holders Rotate Their Keys?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-when-holders-rotate-keys/' },
             { name: 'Coldcard RNG Investigation', note: 'live incident forensics dataset', url: 'https://bitcoindatalabs.github.io/key-rotation-data/events/coldcard-2026/docs/' },
             { name: 'Who Patches the Lightning Network?', note: 'software patching vs key rotation', url: '#ln-upgrade-dynamics' },
+            { name: 'Do Bitcoin Holders Move Quantum-Exposed Coins?', note: 'companion study on quantum-exposed supply', url: '#pq-exposure-migration' },
+        ],
+    },
+    {
+        id: 'pq-exposure-migration',
+        series: 'bitcoin-software',
+        num: '04',
+        question: 'Do holders move exposed coins?',
+        title: 'Do Bitcoin Holders Move Quantum-Exposed Coins?',
+        subtitle: 'Evidence from Key-Level Exposure and Flows, 2009\u20132026',
+        authors: 'Saurabh Kumar and Marisha Sahay',
+        arxiv: '2612.26891', version: 'v1', category: 'cs.CR', cross: '',
+        date: '2026-12-16', firstDate: '2026-12-16',
+        repo: 'https://github.com/bitcoindatalabs/pq-exposure-migration',
+        finding: 'Stopping address reuse shrinks most exposed BTC without a soft fork; dormant coins stay a third of supply.',
+        summary: 'A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Assigning every output an exposure height under draft BIP 362 by key rather than address, we track the exposed stock and flows month by month from 2009 to November 2026 (within 0.009% of an independent key-level count). Through 30 November 2026, 7.24 million BTC (35.96% of supply) sat exposed at rest, up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction. In a descriptive post-cut check through 13 December 2026 after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%), driven 92.2% by outputs of at least 100 BTC and 92.2% by reused hash-based formats, while 98.8% of P2PK stayed unspent.',
+        stats: [
+            { value: '7.24M BTC', label: 'exposed on 30 Nov 2026 (35.96% of supply; 73.3% reused)' },
+            { value: '0 of 12', label: '2024\u20132026 milestones moved coins to fresh keys' },
+            { value: '\u2212878,277', label: 'BTC drop, 1\u201313 Dec (92.2% reused \u2265100 BTC; 98.8% P2PK unspent)' },
+        ],
+        figure: {
+            src: 'assets/research/pq-exposure-migration-fig.png', width: 1540, height: 506,
+            alt: 'Monthly Bitcoin supply exposed at rest from 2009 to November 2026 stacked by script type, rising from 29.0% in January 2021 to 35.96% (7.24 million BTC) in November 2026, with reused SegWit outputs forming the largest share.',
+            caption: 'Monthly Bitcoin supply exposed at rest under BIP 362 by script type, 2009\u2013November 2026. Reused hash-based formats (P2WPKH, P2PKH, P2SH, P2WSH) account for 73.3% of exposed BTC.',
+        },
+        cover: 'assets/research/pq-exposure-migration-cover.jpg',
+        related: [
+            { name: 'Do Bitcoin Holders Move Quantum-Exposed Coins?', note: 'plain-language deep dive', url: 'https://bitcoindatalabs.github.io/deep-dives/analyses/2026-12-do-holders-move-quantum-coins/' },
+            { name: 'When Do Bitcoin Holders Rotate Their Keys?', note: 'companion study on wallet vulnerability rotation', url: '#cold-storage-key-rotation' },
         ],
     },
 ];
 
 // arXiv-style BibTeX, built from the entry so the citation can't drift from the registry.
 window.BDL_BIBTEX = function (p) {
-    const key = p.id === 'cold-storage-key-rotation' ? 'kumar2026coldstorage' : 'kumar' + p.date.slice(0, 4) + p.id.replace(/^ln-/, '').replace(/-/g, '');
+    const keyMap = { 'cold-storage-key-rotation': 'kumar2026coldstorage', 'pq-exposure-migration': 'kumar2026pqexposure' };
+    const key = keyMap[p.id] || ('kumar' + p.date.slice(0, 4) + p.id.replace(/^ln-/, '').replace(/-/g, ''));
     return [
         `@misc{${key},`,
         `  title         = {${p.title} ${p.subtitle.replace('–', '--')}},`,
