@@ -36,6 +36,10 @@ AUTHOR = {
     'name': 'Saurabh Kumar',
     'alternateName': ['sorukumar'],
     'url': 'https://sorukumar.com/',
+    'image': [
+        {'@type': 'ImageObject', '@id': 'https://sorukumar.com/#portrait', 'url': 'https://sorukumar.com/images/saurabh-kumar.jpg', 'contentUrl': 'https://sorukumar.com/images/saurabh-kumar.jpg', 'width': 1200, 'height': 1200},
+        {'@type': 'ImageObject', '@id': 'https://sorukumar.com/#portrait-landscape', 'url': 'https://sorukumar.com/images/saurabh-kumar-landscape.jpg', 'contentUrl': 'https://sorukumar.com/images/saurabh-kumar-landscape.jpg', 'width': 1024, 'height': 683},
+    ],
     'affiliation': {'@type': 'Organization', 'name': 'Bitcoin Data Labs', 'url': SITE},
     'sameAs': ['https://sorukumar.com/', 'https://bitcoindatalabs.org/', 'https://orangemetrics.xyz/', 'https://sorukumar.github.io/', 'https://www.linkedin.com/in/sorukumar/', 'https://github.com/sorukumar', 'https://github.com/bitcoindatalabs', 'https://x.com/sorukumar', 'https://orcid.org/0009-0004-7944-3492', 'https://scholar.google.com/citations?user=oaY9a0UAAAAJ&hl=en', 'https://zenodo.org/communities/bitcoindatalabs', 'https://dataverse.harvard.edu/dataverse/bitcoindatalabs', 'https://huggingface.co/BitcoindataLabs', 'https://sorukumar.medium.com/', 'https://maven.com/sorukumar/lightninganalytics'],
 }
