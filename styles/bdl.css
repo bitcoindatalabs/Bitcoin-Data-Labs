@@ -661,6 +661,10 @@ body.bdl-site {
 }
 .panel h3 { margin: 0 0 0.25rem; font-size: 1.35rem; font-weight: 800; color: var(--secondary); }
 .panel .role { margin: 0 0 1rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary); }
+.founder-head { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1rem; }
+.founder-head h3 { margin: 0 0 0.15rem; }
+.founder-head .role { margin: 0; }
+.founder-avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: center 12%; border: 1px solid var(--bdl-line); flex-shrink: 0; }
 .panel p { margin: 0 0 1rem; font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); }
 .panel p a { color: var(--primary); text-decoration: none; font-weight: 600; }
 .panel p a:hover { text-decoration: underline; }
